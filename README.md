@@ -349,7 +349,6 @@ ipsec-site-to-site-vpn-pfsense/
 ## Auteur
 
 **Hamza El Aouad**, étudiant en B2 Cybersécurité, ECE Paris.
-Je recherche une alternance en cybersécurité et réseaux.
 GitHub : [@hamzaelaouad24-cmd](https://github.com/hamzaelaouad24-cmd)
 
 ## Licence
