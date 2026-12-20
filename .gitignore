@@ -1,0 +1,12 @@
+# Ne jamais versionner de secrets ni de gros fichiers de labo
+*.psk
+*secret*
+*password*
+*.ova
+*.vdi
+*.vmdk
+*.mp4
+*.mkv
+*.pcap
+*.pcapng
+config.xml
